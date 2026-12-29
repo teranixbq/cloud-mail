@@ -44,7 +44,7 @@ admin = "admin@kodeteks.com"
 ai_model = "@cf/meta/llama-3.1-8b-instruct-fast"
 analysis_cache = false
 domain = [ "kodeteks.com" ]
-jwt_secret = "dH1E}]<=aqhYS_Kc;JM}jXEr;k{Ged*?PfhV86GnIz/"
+jwt_secret = "Zah1t8HNwVMBiWjrJryqVJoHJ8vuFDXsEBBW28YehIz"
 orm_log = false
 
 [build]
